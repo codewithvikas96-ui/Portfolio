@@ -48,10 +48,6 @@ export function NetworkPanel() {
             : <NeuralScene playing={visible && playing} onUnavailable={setUnavailable} />)}
           <div className="figure-labels" aria-hidden="true"><span>Input</span><span>Hidden layers</span><span>Output</span></div>
         </div>
-        <figcaption>
-          <div className="figure-stat"><strong>97.78%</strong><span>Digit Lab accuracy on 270 held-out images</span></div>
-          <a href="#digit-lab">View Digit Lab</a>
-        </figcaption>
       </figure>
     </>
   );
