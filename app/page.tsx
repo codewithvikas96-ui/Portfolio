@@ -5,6 +5,7 @@ import { HeroIdentity } from "@/components/hero-identity";
 import { NetworkPanel } from "@/components/network-panel";
 import { ProjectVault } from "@/components/project-vault";
 import { ScrollAnimation } from "@/components/scroll-animation";
+import { SiteHeader } from "@/components/site-header";
 import { EvaluationSection } from "@/components/evaluation-section";
 import portfolio from "@/data/portfolio.json";
 
@@ -15,20 +16,7 @@ export default function Home() {
     <>
       <BootSequence />
       <a className="skip-link" href="#main">Skip to content</a>
-      <header className="site-header" id="top">
-        <div className="shell header-inner">
-          <a className="wordmark" href="#top" aria-label={profile.name + ", home"}>
-            <span className="monogram" aria-hidden="true">&gt;_</span>
-            <span>{profile.name}</span>
-          </a>
-          <nav aria-label="Main navigation">
-            <a href="#work">Projects</a>
-            <a href="#about">About</a>
-            <a href="#assistant">Assistant</a>
-            <a className="nav-contact" href="#contact">Contact</a>
-          </nav>
-        </div>
-      </header>
+      <SiteHeader name={profile.name} />
 
       <main id="main">
         <section className="shell hero" aria-labelledby="hero-heading">
