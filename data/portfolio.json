@@ -1,0 +1,181 @@
+{
+  "profile": {
+    "name": "Vikas Vishwakarma",
+    "role": "Data Science / AI / ML",
+    "intro": "Turning raw data into decisions, complex problems into algorithms, and ideas into intelligent systems",
+    "bio": [
+      "I’m pursuing a BSc in Information Technology at K.V. Pendharkar College in Dombivli, Maharashtra. I’m interested in applied machine learning, semantic search, and data visualization.",
+      "I use Python and SQL to explore data, prepare features, and evaluate models. I also contributed to attendance, leave, and salary workflows for a college HR app built with React Native and Supabase."
+    ],
+    "degree": "BSc Information Technology",
+    "school": "K.V. Pendharkar College",
+    "graduation": "Expected May 2027",
+    "location": "Dombivli, Maharashtra",
+    "tools": [
+      "Python",
+      "SQL",
+      "pandas",
+      "scikit-learn",
+      "PyTorch",
+      "Streamlit"
+    ],
+    "achievement": "First Prize, Shadow Commit Hackathon",
+    "achievementSummary": "QuickFix Lite connected students with local service providers.",
+    "github": "https://github.com/codewithvikas96-ui",
+    "linkedin": "https://www.linkedin.com/in/vikas-vishwakarma-62959a387",
+    "email": "vikas221018@gmail.com"
+  },
+  "evaluation": {
+    "sampleSize": 236,
+    "accuracy": [
+      { "label": "Baseline", "score": 30.1 },
+      { "label": "Fine-tuned", "score": 66.5 }
+    ]
+  },
+  "projects": [
+    {
+      "id": "echo",
+      "category": "search",
+      "field": "Semantic search",
+      "name": "ECHO",
+      "problem": "Relevant passages can be hard to find across scattered documents.",
+      "description": "Find passages across local PDFs, notes, and screenshots with keyword search, embeddings, and OCR.",
+      "metric": "6 of 6",
+      "result": "paraphrased title queries ranked the correct source first.",
+      "details": "I combined BM25 keyword search with FAISS vector retrieval and MiniLM reranking. With separate indexes for titles and passages, the correct source ranked first for all six paraphrased title queries in a targeted test, up from zero with passage-only embeddings.",
+      "tools": [
+        "FastAPI",
+        "FAISS",
+        "SQLite",
+        "Tesseract"
+      ],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "ariaLabel": "ECHO on GitHub",
+          "url": "https://github.com/codewithvikas96-ui/ECHO"
+        }
+      ]
+    },
+    {
+      "id": "digit-lab",
+      "category": "ml",
+      "field": "Computer vision",
+      "name": "Digit Lab",
+      "problem": "Sketches and photos vary too much for hard-coded digit rules.",
+      "description": "Recognize handwritten digits from photos and sketches with a PyTorch model built for browser inference.",
+      "metric": "97.78%",
+      "result": "accuracy on 270 held-out Digits images.",
+      "details": "The PyTorch model reached 97.78% accuracy and 97.75% weighted F1 on 270 held-out scikit-learn Digits images. A separate model exported for browser use reached 98.10% accuracy on 10,000 MNIST test images resized to 8 × 8 pixels.",
+      "tools": [
+        "PyTorch",
+        "scikit-learn",
+        "JavaScript"
+      ],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "ariaLabel": "Digit Lab on GitHub",
+          "url": "https://github.com/codewithvikas96-ui/Digit-Lab"
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "category": "ml",
+      "field": "Regression",
+      "name": "Insurance Charge Prediction",
+      "problem": "Estimate how individual attributes relate to medical insurance charges.",
+      "description": "Estimate insurance charges by comparing linear regression and random forest on 1,338 records.",
+      "metric": "0.874",
+      "result": "test R² for the tuned random forest.",
+      "details": "The tuned random forest achieved a test R² of 0.874, mean five-fold cross-validation R² of 0.852, and test mean absolute error of $2,509.",
+      "tools": [
+        "Python",
+        "pandas",
+        "scikit-learn"
+      ],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "ariaLabel": "Insurance Charge Prediction on GitHub",
+          "url": "https://github.com/codewithvikas96-ui/Insurance-Charge-Prediction"
+        }
+      ]
+    },
+    {
+      "id": "shopsmart",
+      "category": "ml",
+      "field": "Classification",
+      "name": "ShopSmart",
+      "problem": "Most browsing sessions end without a purchase.",
+      "description": "Predict whether a shopping session ends in a purchase with an interpretable decision tree.",
+      "metric": "0.636",
+      "result": "purchase-class F1 on the test set.",
+      "details": "I used five-fold randomized search to tune the pipeline for the imbalanced purchase class. The depth-three tree reached a purchase-class test F1 of 0.636, with precision of 0.70 and recall of 0.58.",
+      "tools": [
+        "Python",
+        "pandas",
+        "scikit-learn"
+      ],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "ariaLabel": "ShopSmart on GitHub",
+          "url": "https://github.com/codewithvikas96-ui/ShopSmart"
+        }
+      ]
+    },
+    {
+      "id": "ipl",
+      "category": "analytics",
+      "field": "Exploratory data analysis",
+      "name": "IPL 2022 Dashboard",
+      "problem": "Season-wide trends are difficult to see in raw match records.",
+      "description": "Explore how toss decisions, venues, and players shaped the IPL season in a Streamlit dashboard.",
+      "metric": "74 matches",
+      "result": "analyzed across 10 teams.",
+      "details": "I explored 20 questions about season performance. Teams that won the toss won about 49% of group-stage matches. I also compared scoring across venues and visualized the distributions in Seaborn.",
+      "tools": [
+        "pandas",
+        "Seaborn",
+        "Streamlit"
+      ],
+      "links": [
+        {
+          "label": "Dashboard code",
+          "ariaLabel": "IPL 2022 Dashboard on GitHub",
+          "url": "https://github.com/codewithvikas96-ui/IPL-2022-Dashboard"
+        },
+        {
+          "label": "Analysis code",
+          "ariaLabel": "IPL 2022 analysis on GitHub",
+          "url": "https://github.com/codewithvikas96-ui/IPL-2022-EDA"
+        }
+      ]
+    },
+    {
+      "id": "plant-disease",
+      "category": "ml",
+      "field": "Computer vision",
+      "name": "Plant Disease Classifier",
+      "problem": "Models trained on clean leaf images can struggle with field photos.",
+      "description": "Identify 38 crop and disease classes from leaf photos with MobileNetV3 and explain predictions with Grad-CAM.",
+      "metric": "66.5%",
+      "result": "top-1 accuracy on 236 field photos after fine-tuning.",
+      "details": "Fine-tuning on PlantDoc field photos improved top-1 accuracy from 30.1% to 66.5% on 236 held-out PlantDoc photos. The fine-tuned model achieved 87.7% top-3 accuracy.",
+      "tools": [
+        "PyTorch",
+        "MobileNetV3",
+        "Grad-CAM"
+      ],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "ariaLabel": "Plant Disease Classifier on GitHub",
+          "url": "https://github.com/codewithvikas96-ui/plant-disease-detector-hin-eng-mar"
+        }
+      ]
+    }
+  ]
+}
